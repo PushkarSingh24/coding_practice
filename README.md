@@ -6,14 +6,14 @@
 
 | Total Problems | Topics |
 |---|---|
-| 54 | 17 |
+| 55 | 17 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (1)
-- [Uncategorized](#uncategorized) (6)
+- [Uncategorized](#uncategorized) (7)
 - [binary search](#binary-search) (1)
 - [brute force](#brute-force) (7)
 - [constructive algorithms](#constructive-algorithms) (3)
@@ -48,6 +48,7 @@
 | 2260A | [Monocarp's Contest](https://codeforces.com/contest/2260/problem/A) | Unrated | [Java 21](https://github.com/PushkarSingh24/coding_practice/blob/HEAD/2260/A%20-%20Monocarp's%20Contest/solution.java) |
 | 2260C | [Maximize XOR, Minimize Operations](https://codeforces.com/contest/2260/problem/C) | Unrated | [Java 21](https://github.com/PushkarSingh24/coding_practice/blob/HEAD/2260/C%20-%20Maximize%20XOR%2C%20Minimize%20Operations/solution.java) |
 | 2286A | [Minutes Before the New Year](https://codeforces.com/contest/2286/problem/A) | Unrated | [Kotlin 1.7](https://github.com/PushkarSingh24/coding_practice/blob/HEAD/2286/A%20-%20Minutes%20Before%20the%20New%20Year/solution.txt) |
+| 2286B | [Diverse Strings](https://codeforces.com/contest/2286/problem/B) | Unrated | [Kotlin 1.7](https://github.com/PushkarSingh24/coding_practice/blob/HEAD/2286/B%20-%20Diverse%20Strings/solution.txt) |
 
 ### binary search
 
